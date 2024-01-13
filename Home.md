@@ -3,7 +3,7 @@
 I navigated the pages of the website in the main file. I imported functions from the pages to render the data and two other function from Utilities just to clean up the title and to check if the url is positive integer number.
 
 
-## `handleNavigation()`
+### `handleNavigation()`
 
 1. When users click on a element that connects to a new page, to give the feeling of a new page for the users I used window.scrollTo(0, 0). 
 
@@ -16,5 +16,5 @@ In this example, we can see how the URL is structured.
 
 3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will render all the data from the home.js module.
 
-## `handleSearch()`
+### `handleSearch()`
 
