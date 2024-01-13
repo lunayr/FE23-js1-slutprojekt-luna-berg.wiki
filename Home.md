@@ -19,3 +19,12 @@ In this example, we can see how I navigate between different pages.
 ### `handleSearch()`
 
 In order to get the value of the search input users write in the search section I used jQuery method `val()`. I also used `cleanUpTitle()` function from _**url.js**_ to make the URL user-friendly, so if the users write in the search section "tom hanks" the space will be replaced with "-" in the URL.
+
+### Add Event Listeners
+
+`$("#nav-search").on("submit", handleSearch);`
+Using the `handleSearch()` function, I added an event listener to the form. So whenever the user will click on the search button or click enter, it will take them to the: 
+`window.location.hash = BASE + SEARCH + "/" + cleanUpTitle(query) + "/1";`
+
+`$(window).on("hashchange", handleNavigation);`
+Whenever there is a change in the hash I use handleNavigation() to re-render the page.
