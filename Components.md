@@ -1,5 +1,5 @@
 
-# **card.js**
+# ### **card.js**
 
 Card component that displays multiple types of media (tv shows, movies, persons & their title, date, score).
 
