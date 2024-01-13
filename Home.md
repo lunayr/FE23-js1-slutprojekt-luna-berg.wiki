@@ -7,14 +7,14 @@ I navigated the pages of the website in the main file. I imported functions from
 
 1. When users click on a element that connects to a new page, to give the feeling of a new page for the users I reset the scroll position with `window.scrollTo(0, 0)`. 
 
-2. I used `window.location.hash` to navigate the URL. I split the elements of the URL with "/". 
+2. I used `window.location.hash` to navigate between different pages. I split the elements of the URL with "/" to create hierarchy on the navigation.
 
  ` if (query && (module === HOME || module === ERROR)) {`
     `window.location.hash = BASE + HOME;`
   `}` 
-In this example, we can see how the URL is structured.
+In this example, we can see how I navigate between different pages.
 
-3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will render all the data from the home.js module.
+3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will fetch all the data and render it from the home.js module.
 
 ### `handleSearch()`
 
