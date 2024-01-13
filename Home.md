@@ -5,7 +5,7 @@ I navigated the pages of the website in the main file. I imported functions from
 
 ### `handleNavigation()`
 
-1. When users click on a element that connects to a new page, to give the feeling of a new page for the users I used window.scrollTo(0, 0). 
+1. When users click on a element that connects to a new page, to give the feeling of a new page for the users I reset the scroll position with `window.scrollTo(0, 0)`. 
 
 2. I used `window.location.hash` to navigate the URL. I split the elements of the URL with "/". 
 
