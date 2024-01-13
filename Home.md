@@ -25,7 +25,9 @@ In order to get the value of the search input users write in the search section 
 1- `$("#nav-search").on("submit", handleSearch);`
 
 Using the `handleSearch()` function, I added an event listener to the form. So whenever the user will click on the search button or click enter, it will take them to the: 
+
 `window.location.hash = BASE + SEARCH + "/" + cleanUpTitle(query) + "/1";`
+
 
 2 - `$(window).on("hashchange", handleNavigation);`
 
