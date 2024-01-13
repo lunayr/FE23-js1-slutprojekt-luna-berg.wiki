@@ -9,4 +9,4 @@ A function that creates responsive container that wraps around any content.
 
 ### **detail.js**
 
-A component only used for hero.js. 
+A component only used for _hero.js_. It creates keys and values of the media information. 
