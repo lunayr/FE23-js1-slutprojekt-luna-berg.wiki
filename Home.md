@@ -24,9 +24,9 @@ In order to get the value of the search input users write in the search section 
 
 1- `$("#nav-search").on("submit", handleSearch);`
 
-Using the `handleSearch()` function, I added an event listener to the form. So whenever the user will click on the search button or click enter, it will take them to the search results page.
+Using the `handleSearch()`, I added an event listener to the form. So whenever the user will click on the search button or click enter, it will take them to the search results page.
 
 
 2 - `$(window).on("hashchange", handleNavigation);`
 
-Whenever there is a change in the hash I use handleNavigation() to re-render the page.
+Whenever there is a change in the hash I use `handleNavigation()` to re-render the page.
