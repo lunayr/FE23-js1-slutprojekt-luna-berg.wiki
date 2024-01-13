@@ -18,3 +18,4 @@ In this example, we can see how I navigate between different pages.
 
 ### `handleSearch()`
 
+In order to get the value of the search input users write in the search section I used jQuery method `val()`. I also used `cleanUpTitle()` function from _**url.js**_ to make the URL user-friendly, so if the users write in the search section "tom hanks" the space will be replaced with "-" in the URL.
