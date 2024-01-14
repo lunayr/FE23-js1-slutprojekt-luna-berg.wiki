@@ -1,32 +1,34 @@
 # main.js
 
-I navigated the pages of the website in the main file. I imported functions from the **_pages.js_** to render the data and two other function from Utilities just to clean up the title and to check if the URL is positive integer number for the pagination.
+
+The website navigation handled in the main file, leveraging functions from the **pages** module for data rendering. Two additional functions from the Utilities were imported to streamline title cleanup and validate whether the URL represents a positive integer for pagination.
 
 
 ### `handleNavigation()`
 
-1. When users click on a element that connects to a new page, to give the feeling of a new page for the users I reset the scroll position with `window.scrollTo(0, 0)`. 
+1. To emulate the experience of navigating to a new page when users click on an element linking to a different section, the scroll position is reset using window.scrollTo(0, 0).
 
-2. I used `window.location.hash` to navigate between different pages. I split the elements of the URL with "/" to create hierarchy on the navigation.
+2. The navigation between distinct pages was facilitated using window.location.hash. To establish a hierarchical structure in the navigation, the elements of the URL were segmented by "/" through parsing.
 
  ` if (query && (module === HOME || module === ERROR)) {`
     `window.location.hash = BASE + HOME;`
   `}` 
-In this example, we can see how I navigate between different pages.
 
-3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will fetch all the data and render it from the **_home.js_** module.
+This example illustrates the navigation process between various pages.
+
+3. A switch case statement was implemented to handle the rendering of different pages, with each module responsible for its respective page. For instance, the home page module (**home.js**) is designed to fetch and render all relevant data when invoked.
 
 ### `handleSearch()`
 
-In order to get the value of the search input users write in the search section I used jQuery method `val()`. I also used `cleanUpTitle()` function from _**url.js**_ to make the URL user-friendly, so if the users write in the search section "tom hanks" the space will be replaced with "-" in the URL.
+The search input value, entered by users in the search section, is retrieved using the jQuery method val(). Additionally, the cleanUpTitle() function from the `url.js` module is employed to enhance URL user-friendliness. This function replaces spaces with hyphens, ensuring a coherent representation in the URL. For example, if users input "tom hanks" in the search section, the corresponding URL will reflect this as "tom-hanks".
 
 ## ### Add Event Listeners
 
 1- `$("#nav-search").on("submit", handleSearch);`
 
-Using the `handleSearch()`, I added an event listener to the form. So whenever the user will click on the search button or click enter, it will take them to the search results page.
+An event listener for the form was integrated using the handleSearch() function. Consequently, when users click the search button or press enter, they are redirected to the search results page.
 
 
 2 - `$(window).on("hashchange", handleNavigation);`
 
-Whenever there is a change in the hash I use `handleNavigation()` to re-render the page.
+The handleNavigation() function is invoked upon any change in the hash. This ensures that the page is re-rendered to reflect the updated state.
