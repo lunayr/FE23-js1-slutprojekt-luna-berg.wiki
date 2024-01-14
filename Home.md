@@ -16,7 +16,7 @@ The website navigation handled in the main file, leveraging functions from the *
 
 This example illustrates the navigation process between various pages.
 
-3. A switch case statement was implemented to handle the rendering of different pages, with each module responsible for its respective page. For instance, the home page module (**home.js**) is designed to fetch and render all relevant data when invoked.
+3. A switch case statement was implemented to handle the rendering of different pages, with each module responsible for its respective page. For instance, the home page module `home.js` is designed to fetch and render all relevant data when invoked.
 
 ### `handleSearch()`
 
