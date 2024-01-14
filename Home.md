@@ -1,6 +1,6 @@
 # main.js
 
-I navigated the pages of the website in the main file. I imported functions from the _pages.js_ to render the data and two other function from Utilities just to clean up the title and to check if the URL is positive integer number for the pagination.
+I navigated the pages of the website in the main file. I imported functions from the **_pages.js_** to render the data and two other function from Utilities just to clean up the title and to check if the URL is positive integer number for the pagination.
 
 
 ### `handleNavigation()`
@@ -14,7 +14,7 @@ I navigated the pages of the website in the main file. I imported functions from
   `}` 
 In this example, we can see how I navigate between different pages.
 
-3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will fetch all the data and render it from the home.js module.
+3. I made a switch case statement where each module will render the current page. So if the module is the home page, it will fetch all the data and render it from the **_home.js_** module.
 
 ### `handleSearch()`
 
