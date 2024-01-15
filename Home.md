@@ -8,7 +8,7 @@ The website navigation handled in the main file, leveraging functions from the *
 
 1. To emulate the experience of navigating to a new page when users click on an element linking to a different section, the scroll position is reset using window.scrollTo(0, 0).
 
-2. The navigation between distinct pages was facilitated using window.location.hash. To establish a hierarchical structure in the navigation, the elements of the URL were segmented by "/" through parsing.
+2. The navigation between distinct pages was facilitated using `window.location.hash`. To establish a hierarchical structure in the navigation, the elements of the URL were segmented by "/" through parsing.
 
  ` if (query && (module === HOME || module === ERROR)) {`
     `window.location.hash = BASE + HOME;`
